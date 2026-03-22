@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--Menu lateral com navegação principal-->
+    <nav class="sidebar">
+        <div class="logo">
+    <img src="images/logo.png" alt="Logo Beatriz">
+</div>  
+        <!--Links das páginas do portfólio-->
+        <ul class="menu">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="formacao.html">Formação</a></li>
+        <li><a href="portfolio.html" class="active">Portfólio</a></li>
+        <li><a href="contato.html">Contato</a></li>
+    </ul> 
+    <!--Botão para alternar entre tema escuro e claro-->
+    <button id="toggleTema" class="botao-tema">🌙</button>
+    </nav>
+    <main>
+        <section class="portfolio">
+            <h1>Portfólio</h1>
+
+            <div class="portfolio-grid">
+
+                <div class="card-projeto animar">
+                    <h3>Cofrinho</h3>
+                    <p>Projeto desenvolvido em Java.</p>
+                    <a href="https://github.com/BeangelinoDev/cofrinho-java"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="botao">
+                    Ver projeto
+                </a>
+                </div>
+
+                <div class="card-projeto animar">
+                    <h3>Carrinho de Compras</h3>
+                    <p>Interface de carrinho usando HTML e CSS.</p>
+                    <a href="https://github.com/BeangelinoDev/shopping-cart"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="botao">
+                    Ver projeto
+                </a>
+                </div>
+
+                <div class="card-projeto animar">
+                    <h3>Meu Primeiro Portfólio</h3>
+                    <p>Primeira versão do meu site pessoal.</p>
+                    <a href="https://github.com/BeangelinoDev/portfolioatualizado"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="botao">
+                    Ver projeto
+                </a>
+                </div>
+
+                <div class="card-projeto animar">
+                    <h3>Página de Login</h3>
+                    <p>Tela de login com layout moderno.</p>
+                    <a href="https://github.com/BeangelinoDev/login-page"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="botao">
+                    Ver projeto
+                </a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
